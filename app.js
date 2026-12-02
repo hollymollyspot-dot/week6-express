@@ -33,7 +33,7 @@ export default function appSrc(express, bodyParser, createReadStream, crypto, ht
     });
 
     app.get('/code/', (req, res) => {
-        createReadStream(import.meta.url.substring(8)).pipe(res);
+    createReadStream(new URL(import.meta.url)).pipe(res);
     });
 
     app.get('/sha1/:input/', (req, res) => {
