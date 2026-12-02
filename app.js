@@ -2,7 +2,7 @@
 export default function appSrc(express, bodyParser, createReadStream, crypto, http) {
     const app = express();
 
-    const login = 'govallo';
+    const login = '01626572-9a44-40bd-a79b-7faf7a983c82';
 
     app.use((req, res, next) => {
         res.setHeader('Access-Control-Allow-Origin', '*');
